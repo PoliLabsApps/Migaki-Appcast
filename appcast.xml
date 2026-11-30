@@ -7,6 +7,36 @@
         <language>en</language>
 
         <item>
+            <title>Version 2.8</title>
+            <pubDate>Mon, 30 Nov 2026 12:25:00 +0000</pubDate>
+            <sparkle:version>2.8</sparkle:version>
+            <sparkle:shortVersionString>2.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>Migaki 2.8</h3>
+                <p>Cycle through your queue with ↑ and ↓, and keep your HDR and 10-bit footage intact with new Preserve defaults.</p>
+                <h4>New Features</h4>
+                <ul>
+                    <li>Queue Cycling — press ↑ or ↓ in any editor to jump to the previous or next file in your queue — any edits you've made are applied automatically; color-coded dots show where you are, with a sound, thumbnail, and name as you flip through</li>
+                    <li>Preserve Defaults — new Preserve HDR and Preserve 10-Bit toggles in Global Defaults → Video apply to every clip you drop in, so a big batch of 10-bit footage no longer needs each editor opened one by one; Preserve 10-Bit is on by default</li>
+                    <li>HDR to 10-Bit SDR — HDR clips can now keep their smoother 10-bit color without staying HDR</li>
+                </ul>
+                <h4>Improvements</h4>
+                <ul>
+                    <li>Preserve Card — the Video editor's separate Preserve HDR and Preserve 10-Bit bubbles are now one Preserve card with HDR and 10-Bit buttons</li>
+                    <li>Fast Forward &amp; Rewind — while a file is playing in any editor, hold ← or → to fast-forward or rewind it — let go and it carries on playing; when paused, the arrows still step one frame at a time</li>
+                    <li>Keyboard Shortcuts — the shortcuts popup now lists ↑ ↓ for moving through the queue</li>
+                    <li>Seamless Backgrounds — your appearance effect keeps flowing without restarting when you move between files in an editor</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/PoliLabsApps/Migaki-Releases/releases/download/2.8/Migaki.dmg"
+                sparkle:edSignature="LK7j92K7Yv68pv4SHaf31HawkYqxXQi1W/FmMW18KRi//QpyK5bjCi92KQ2WZyggRv13ub4Q6up20zPd3zHfDg=="
+                length="81755279"
+                type="application/octet-stream" />
+        </item>
+
+        <item>
             <title>Version 2.7</title>
             <pubDate>Fri, 30 Oct 2026 07:05:05 +0000</pubDate>
             <sparkle:version>2.7</sparkle:version>
