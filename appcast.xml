@@ -7,6 +7,43 @@
         <language>en</language>
 
         <item>
+            <title>Version 2.9</title>
+            <pubDate>Mon, 07 Dec 2026 06:25:00 +0000</pubDate>
+            <sparkle:version>2.9</sparkle:version>
+            <sparkle:shortVersionString>2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>Migaki 2.9</h3>
+                <p>Redesigned editors, a new Audio Swap Format, Source frame rate, and scroll-to-step frames.</p>
+                <h4>New Features</h4>
+                <ul>
+                    <li>GIF Source Size — the GIF editor's Quality bubble now has a Source option that exports at the clip's original size, no resizing</li>
+                    <li>Cycle Chevrons — the queue-cycling dots now have up and down chevrons on either side; they light up only when there's a file to go to in that direction, click to step through the queue, and hold to fast-cycle like holding ↑ or ↓</li>
+                    <li>Scroll to Step Frames — scroll the mouse wheel or trackpad anywhere over an editor to move the playhead exactly one frame per tick — up goes forward, down goes back</li>
+                    <li>Source Frame Rate — Video's Target FPS is now a dropdown with Auto, Source, 30, and 60; Source keeps the clip's original frame rate untouched — no retiming, no frame synthesis</li>
+                    <li>Audio Swap Format — the Audio editor now has a Swap Format bubble — export as .mp3 (default) or lossless .wav</li>
+                </ul>
+                <h4>Improvements</h4>
+                <ul>
+                    <li>Audio Editor Layout — the Audio editor now matches the Video editor: settings on the left, with Source Info and a new live Output Info on the right</li>
+                    <li>WebM in Audio Editor — WebM videos now work fully in the Audio editor</li>
+                    <li>Portrait Editor Layout — the Video and Audio portrait editors' controls are now one tidy column beside the video: settings on top, a divider, then Source and Output Info side by side</li>
+                    <li>GIF Size Picker — now a single compact picker — click it to choose Source, 480p, 720p, or 1080p</li>
+                    <li>Info Bubbles — Source Info is now all grey, and Output Info only highlights in blue what you can actually change</li>
+                    <li>Horizontal Pickers — the Target FPS and GIF size pickers now open as a horizontal row of options, like Swap Format</li>
+                    <li>Change File Type — the queue's Change File Type popup now opens above the icon as a horizontal row of tiles</li>
+                    <li>GIF Preview Chip — the GIF Preview button was redesigned: it reads Generate, then grows into a Regenerate chip with the file size (in green) beneath a divider</li>
+                    <li>Cleaner Bubbles — removed the extra frame-rate line under Target FPS and the caption under Preserve — Output Info already shows the same thing</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/PoliLabsApps/Migaki-Releases/releases/download/2.9/Migaki.dmg"
+                sparkle:edSignature="c5Hg4C+nPuLBro83pHSaTjGjDOTHyYMf5ZQRWbUYvy5Iitac6oFIzVwNOUEAfbrIwnR15cib2xKN15q7TFskAA=="
+                length="81936187"
+                type="application/octet-stream" />
+        </item>
+
+        <item>
             <title>Version 2.8</title>
             <pubDate>Mon, 30 Nov 2026 12:25:00 +0000</pubDate>
             <sparkle:version>2.8</sparkle:version>
